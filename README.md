@@ -15,7 +15,7 @@ and managing the overall system architecture.
 ## Purpose and Organization:
 
 This repository is primarily used to store, organize, and pull down relevant project code into our raspberry pis and arduinos.
-The organization of this repository is broken down by individual assignment, ie. Assignment 1, Assignment 2, Mini Project.
+The organization of this repository is broken down by individual assignment, ie. Assignment 1, Assignment 2, Mini Project, Demo 1, Demo2, and Final Demo.
 Within each assignment folder you can find the specific python and arduino sketch files relevant to a certain assignment.
 These files are named by either their assignment name or their purpose, ie. python_1a.py, or MiniProjectPi.py
 
@@ -24,6 +24,7 @@ These files are named by either their assignment name or their purpose, ie. pyth
 Raspberry Pi 4 Model B
 Arduino UNO R3
 
+opencv for computer vision controls
 numpy (for arrays and computations), time (for sleep and time controls), board (for communicating with raspberry pi), 
 busio (for i2C and interconnectivity), smbus2 (for read and write and i2c), 
 adafruit_character_lcd.character_lcd_rgb_i2c as character_lcd (for using the lcd display with the raspberri pi),
