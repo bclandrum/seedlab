@@ -24,8 +24,11 @@ These files are named by either their assignment name or their purpose, ie. pyth
 Raspberry Pi 4 Model B
 Arduino UNO R3
 
-opencv for computer vision controls
 numpy (for arrays and computations), time (for sleep and time controls), board (for communicating with raspberry pi), 
 busio (for i2C and interconnectivity), smbus2 (for read and write and i2c), 
 adafruit_character_lcd.character_lcd_rgb_i2c as character_lcd (for using the lcd display with the raspberri pi),
 cv2 (for openCV and computer vision applications).
+import json (for json calibration files)
+import threading (for continuous LCD updates)
+import queue (for queueing LCD display messages)
+import struct (for sending info to the Arduino)
