@@ -1,3 +1,8 @@
+# Josiah Husmann, Bradley Landrum
+# SEED Lab - Final Demo
+# The goal of this program is to detect ArUco markers and distinguish angle, and color of arrows next to Markers and send all information to the Arduino via I2C
+
+
 import cv2
 import cv2.aruco as aruco
 import numpy as np
