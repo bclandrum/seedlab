@@ -1,5 +1,6 @@
 // Final Demo: Cailey Cashion and Stefan Marshall
 // Team 1
+// Purpose of this code is to communicate between the Pi and Arduino to exectute movements 
 
 #include <Arduino.h>
 #include <Wire.h>
