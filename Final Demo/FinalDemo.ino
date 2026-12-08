@@ -1,4 +1,4 @@
-// Demo 2: Search, move and optional turn
+// Final Demo: Cailey Cashion and Stefan Marshall
 // Team 1
 
 #include <Arduino.h>
