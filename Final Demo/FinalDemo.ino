@@ -272,8 +272,7 @@ void updateNavigation(unsigned long now, float dt) {
     if (relativeMotionComplete()) searchNextMarker(now);
     return;
   }
-  // The visited marker stays close after a turn. Only acquire a farther target
-  // on the next search. This is a range heuristic because packets carry no ID.
+  
   const bool visible = visionFresh(now) && beaconDetected &&
       (!searchingNextMarker || beaconDistanceM > NEXT_MARKER_MIN_DISTANCE_M);
   if (visible) lastMarkerVisibleMs = now;
